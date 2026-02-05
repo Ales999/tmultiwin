@@ -1,7 +1,21 @@
-# Tauri + React + Typescript
+Test Multi-Window with Tauri for issue
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+Simple create App:
 
-## Recommended IDE Setup
+```
+yarn create tauri-app
+```
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+Set yarn/React/TypeScript for peoject settings.
+
+Modify code ....
+
+
+If you run it as debugging, `yarn tauri dev`, there will be two windows with the correct content:
+
+![dev](_screenshots/dev-mode.png)
+
+If you compile it into a release and run it as, you will have two windows with the same content:
+
+![release](_screenshots/release-mode.png)
+
