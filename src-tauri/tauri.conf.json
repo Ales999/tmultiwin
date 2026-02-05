@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schema.tauri.app/config/2",
+  "$schema": "tauri2_schema.json",
   "productName": "tmultiwin",
   "version": "0.1.0",
   "identifier": "com.alexey.tmultiwin",
@@ -12,9 +12,17 @@
   "app": {
     "windows": [
       {
-        "title": "tmultiwin",
+        "label": "main",
+        "title": "Primary Window",
         "width": 800,
         "height": 600
+      },
+      {
+        "label": "tasks",
+        "title": "Secondary Window",
+        "width": 800,
+        "height": 600,
+        "url": "tasks.html"
       }
     ],
     "security": {
